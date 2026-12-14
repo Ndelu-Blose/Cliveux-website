@@ -41,11 +41,11 @@ function FloatingCard({
 /** Laptop and phone showing an example site, with the results a site brings floating around it. */
 function DeviceShowcase() {
   return (
-    <div aria-hidden className="relative mx-auto mt-14 w-full max-w-5xl sm:mt-16">
+    <div aria-hidden className="relative mx-auto mt-14 w-full max-w-4xl sm:mt-16">
       <div className="absolute inset-x-[8%] inset-y-[10%] -z-10 rounded-full bg-accent/25 blur-3xl" />
 
       <FloatingCard
-        className="-left-20 top-20"
+        className="-left-24 top-24"
         icon={
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#25D366]">
             <WhatsAppIcon className="h-5 w-5 text-white" />
@@ -63,7 +63,7 @@ function DeviceShowcase() {
         label="Booking confirmed"
       />
       <FloatingCard
-        className="-left-12 bottom-16 [animation-delay:1.6s]"
+        className="-left-14 bottom-20 [animation-delay:1.6s]"
         icon={
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/15">
             <Search className="h-4 w-4 text-accent-text" strokeWidth={2.5} />
@@ -72,34 +72,42 @@ function DeviceShowcase() {
         label="#2 on Google"
       />
 
-      {/* Laptop */}
-      <div className="relative z-10 rounded-t-2xl bg-[#1A1A1A] px-2.5 pt-2.5 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.5)] sm:px-3 sm:pt-3">
-        <div className="overflow-hidden rounded-t-lg bg-[#FAFAFA] text-left">
-          <div className="flex items-center justify-between border-b border-black/5 px-4 py-2.5 text-[11px] text-neutral-500 sm:px-5 sm:py-3 sm:text-xs">
-            <strong className="text-sm text-neutral-900">Thandi Studio</strong>
-            <span className="hidden sm:inline">Services · Prices · Book</span>
-          </div>
-          <div className="grid sm:grid-cols-2">
-            <div className="flex flex-col gap-3 px-5 py-8 sm:px-8 sm:py-10">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-text">Umhlanga</span>
-              <span className="text-3xl font-semibold leading-[1.05] tracking-tight text-neutral-900 sm:text-4xl">
-                Hair that turns heads.
-              </span>
-              <span className="mt-2 self-start rounded-full bg-neutral-900 px-4 py-2 text-xs font-semibold text-white">
-                Book a chair
-              </span>
+      {/* Laptop: lid with even bezel and camera, 16:10 screen, then the base with its opening notch. */}
+      <div className="relative z-10 mx-auto w-[86%]">
+        <div className="relative rounded-[14px] bg-[#1A1A1A] p-[1.4%] pb-[2.2%] shadow-[0_40px_80px_-40px_rgba(0,0,0,0.55)] ring-1 ring-black/30 sm:rounded-[20px]">
+          <span className="absolute left-1/2 top-[0.55%] h-1 w-1 -translate-x-1/2 rounded-full bg-neutral-600 sm:top-[0.6%] sm:h-1.5 sm:w-1.5" />
+          <div className="flex aspect-[16/10] flex-col overflow-hidden rounded-[4px] bg-[#FAFAFA] text-left sm:rounded-md">
+            <div className="flex items-center justify-between border-b border-black/5 px-3 py-2 text-[10px] text-neutral-500 sm:px-5 sm:py-3 sm:text-xs">
+              <strong className="text-[11px] text-neutral-900 sm:text-sm">Thandi Studio</strong>
+              <span className="hidden sm:inline">Services · Prices · Book</span>
             </div>
-            <div className="relative hidden min-h-[260px] overflow-hidden bg-gradient-to-br from-[#EDE6D8] via-[#E2D6C0] to-[#CDB892] sm:block">
-              <div className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/30" />
-              <div className="absolute bottom-6 left-8 h-24 w-24 rounded-full bg-white/25" />
+            <div className="grid flex-1 grid-cols-[1.1fr_1fr]">
+              <div className="flex flex-col justify-center gap-2 px-3 sm:gap-3 sm:px-8">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-accent-text sm:text-[11px]">
+                  Umhlanga
+                </span>
+                <span className="text-lg font-semibold leading-[1.05] tracking-tight text-neutral-900 sm:text-4xl">
+                  Hair that turns heads.
+                </span>
+                <span className="mt-1 self-start rounded-full bg-neutral-900 px-3 py-1.5 text-[9px] font-semibold text-white sm:mt-2 sm:px-4 sm:py-2 sm:text-xs">
+                  Book a chair
+                </span>
+              </div>
+              <div className="relative overflow-hidden bg-gradient-to-br from-[#EDE6D8] via-[#E2D6C0] to-[#CDB892]">
+                <div className="absolute -right-10 -top-10 h-1/2 w-2/3 rounded-full bg-white/30" />
+                <div className="absolute bottom-[12%] left-[14%] h-1/4 w-1/3 rounded-full bg-white/25" />
+              </div>
             </div>
           </div>
         </div>
+        <div className="relative mx-[-6%] h-2.5 rounded-b-[10px] rounded-t-[2px] bg-gradient-to-b from-[#E6E6E6] via-[#CFCFCF] to-[#9E9E9E] sm:h-4 sm:rounded-b-[16px]">
+          <span className="absolute left-1/2 top-0 h-1/2 w-[15%] -translate-x-1/2 rounded-b-md bg-[#BDBDBD]" />
+        </div>
+        <div className="mx-[-2%] h-3 rounded-[50%] bg-black/15 blur-md" />
       </div>
-      <div className="relative z-10 mx-[-3%] h-3 rounded-b-2xl bg-neutral-300 sm:h-3.5" />
 
       {/* Phone */}
-      <div className="absolute -bottom-2 right-0 z-30 hidden h-64 w-32 rounded-[22px] bg-[#1A1A1A] p-2 shadow-[0_30px_50px_-24px_rgba(0,0,0,0.55)] md:block">
+      <div className="absolute bottom-0 right-0 z-30 hidden h-64 w-32 rounded-[22px] bg-[#1A1A1A] p-2 shadow-[0_30px_50px_-24px_rgba(0,0,0,0.55)] md:block">
         <div className="flex h-full flex-col gap-2 rounded-[15px] bg-white px-2.5 py-3.5 text-left">
           <span className="text-[10px] font-bold text-neutral-900">Thandi Studio</span>
           <span className="text-[15px] font-semibold leading-tight tracking-tight text-neutral-900">
