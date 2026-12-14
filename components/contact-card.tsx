@@ -1,12 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { ArrowRight, Clock, Mail, MapPin } from "lucide-react";
 import type { ComponentType } from "react";
 import { AnimateOnScroll } from "@/components/animate-on-scroll";
-import { StartProjectButton } from "@/components/contact-modal-provider";
 import { SocialLinks, WhatsAppIcon } from "@/components/social-links";
 import { EMAIL, whatsappUrl } from "@/lib/contact";
 import { cn } from "@/lib/utils";
@@ -36,8 +33,8 @@ const primaryChannels: {
     external: true,
     ariaLabel: "Open WhatsApp chat with CliveUX",
     icon: WhatsAppIcon,
-    brandColor: "#25D366",
-    iconBg: "bg-[#25D366]/10",
+    brandColor: "#FFFFFF",
+    iconBg: "bg-[#25D366]",
   },
   {
     id: "email",
@@ -48,8 +45,8 @@ const primaryChannels: {
     external: false,
     ariaLabel: `Send an email to CliveUX at ${EMAIL}`,
     icon: Mail,
-    brandColor: "var(--accent-text)",
-    iconBg: "bg-accent/10",
+    brandColor: "var(--background)",
+    iconBg: "bg-foreground",
   },
 ];
 
@@ -83,12 +80,6 @@ export function ContactCard() {
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               Tell us about your business and what&apos;s getting in the way. We&apos;ll reply with a clear plan and quote.
             </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <StartProjectButton size="lg" className="sm:min-w-[180px]" />
-              <Button size="lg" variant="brandOutline" asChild className="sm:min-w-[180px]">
-                <Link href="/packages">View Packages</Link>
-              </Button>
-            </div>
           </div>
         </AnimateOnScroll>
 
@@ -137,7 +128,7 @@ export function ContactCard() {
                     >
                       <div
                         className={cn(
-                          "flex h-12 w-12 shrink-0 items-center justify-center rounded-full",
+                          "flex h-13 w-13 shrink-0 items-center justify-center rounded-full",
                           channel.iconBg
                         )}
                       >
@@ -145,7 +136,7 @@ export function ContactCard() {
                           className="inline-flex"
                           style={{ color: channel.brandColor }}
                         >
-                          <Icon className="h-6 w-6" />
+                          <Icon className="h-7 w-7" />
                         </span>
                       </div>
                       <div className="flex min-w-0 flex-1 flex-col text-left">

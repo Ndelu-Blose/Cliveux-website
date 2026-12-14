@@ -49,8 +49,8 @@ export function Footer() {
               <h3 className="font-semibold mb-4 text-sm text-white">Company</h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="/#about" className={footerLinkClass}>
-                    About
+                  <Link href="/packages" className={footerLinkClass}>
+                    Packages
                   </Link>
                 </li>
                 <li>

@@ -1,12 +1,11 @@
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
-import { Problem } from "@/components/problem"
+import { ClientStrip } from "@/components/client-strip"
 import { Services } from "@/components/services"
-import { SmmeFocus } from "@/components/smme-focus"
-import { Journey } from "@/components/journey"
-import { Work } from "@/components/work"
-import { WhyCliveux } from "@/components/why-cliveux"
-import { Approach } from "@/components/approach"
+import { HomePricing } from "@/components/home-pricing"
+import { QuickQuote } from "@/components/quick-quote"
+import { HowItWorks } from "@/components/how-it-works"
+import { Faq } from "@/components/faq"
 import { ContactCard } from "@/components/contact-card"
 import { Footer } from "@/components/footer"
 
@@ -16,13 +15,12 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <Problem />
+        <ClientStrip />
         <Services />
-        <SmmeFocus />
-        <Journey />
-        <Work />
-        <WhyCliveux />
-        <Approach />
+        <HomePricing />
+        <QuickQuote />
+        <HowItWorks />
+        <Faq />
         <ContactCard />
       </main>
       <Footer />

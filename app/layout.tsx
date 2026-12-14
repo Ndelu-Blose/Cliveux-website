@@ -4,6 +4,7 @@ import Script from "next/script"
 import { Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { BackToTop } from "@/components/back-to-top"
+import { WhatsAppFloat } from "@/components/whatsapp-float"
 import { ContactModalProvider } from "@/components/contact-modal-provider"
 import { EMAIL, LEGAL_NAME, REGISTRATION_NUMBER } from "@/lib/contact"
 import { SOCIAL_PLATFORMS } from "@/lib/social-links"
@@ -157,6 +158,7 @@ export default function RootLayout({
         </Script>
         <ContactModalProvider>{children}</ContactModalProvider>
         <BackToTop />
+        <WhatsAppFloat />
         <Analytics />
       </body>
     </html>
